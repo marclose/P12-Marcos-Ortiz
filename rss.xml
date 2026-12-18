@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Reseñas de videojuegos de Marcos</title>
+    <link>https://marclose.github.io/P12-Marcos-Ortiz/</link>
+    <description>Mi opinión sobre los juegos que voy jugando.</description>
+    <language>es-es</language>
+    <lastBuildDate>Fri, 18 Dec 2026 17:30:00 +0100</lastBuildDate>
+    <atom:link href="https://marclose.github.io/P12-Marcos-Ortiz/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Reseña: Grand Theft Auto VI</title>
+      <link>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-18-gta-vi.html</link>
+      <guid isPermaLink="false">resena-001</guid>
+      <pubDate>Fri, 18 Dec 2026 17:30:00 +0100</pubDate>
+      <description>Mi reseña de Grand Theft Auto VI, el juego de mundo abierto de Rockstar.</description>
+    </item>
+  </channel>
+</rss>
