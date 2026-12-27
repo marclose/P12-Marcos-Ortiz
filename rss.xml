@@ -5,23 +5,28 @@
     <link>https://marclose.github.io/P12-Marcos-Ortiz/</link>
     <description>Mi opinión sobre los juegos que voy jugando.</description>
     <language>es-es</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate>
     <atom:link href="https://marclose.github.io/P12-Marcos-Ortiz/rss.xml" rel="self" type="application/rss+xml"/>
-
+    <item>
+      <title>Reseña: Celeste</title>
+      <link>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-27-celeste.html</link>
+      <guid isPermaLink="false">resena-003</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description><![CDATA[<p>Los controles responden muy bien y cada pantalla es un reto corto. Fallas mucho, pero vuelves a intentarlo enseguida.</p><p><img src="https://marclose.github.io/P12-Marcos-Ortiz/img/celeste.svg" alt="Nota: 9 sobre 10" width="240"/></p>]]></description>
+    </item>
     <item>
       <title>Reseña: Hollow Knight: Silksong</title>
       <link>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-27-silksong.html</link>
       <guid isPermaLink="false">resena-002</guid>
       <pubDate>Sun, 27 Dec 2026 10:00:00 +0100</pubDate>
-      <description>Hollow Knight: Silksong me ha gustado mucho. Destacan sus combates rápidos, su ambientación y las ganas que da de explorar cada rincón. Es exigente, pero superar a cada jefe resulta muy satisfactorio.</description>
+      <description><![CDATA[<p>Silksong me ha gustado mucho: combates rápidos y muchas ganas de explorar.</p><p><img src="https://marclose.github.io/P12-Marcos-Ortiz/img/silksong.svg" alt="Nota: 9 sobre 10" width="240"/></p>]]></description>
     </item>
-
     <item>
       <title>Reseña: Grand Theft Auto VI</title>
       <link>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-18-gta-vi.html</link>
       <guid isPermaLink="false">resena-001</guid>
       <pubDate>Fri, 18 Dec 2026 17:30:00 +0100</pubDate>
-      <description>Mi reseña de Grand Theft Auto VI, el juego de mundo abierto de Rockstar.</description>
+      <description><![CDATA[<p>Mi reseña de Grand Theft Auto VI, el juego de mundo abierto de Rockstar.</p><p><img src="https://marclose.github.io/P12-Marcos-Ortiz/img/gta-vi.svg" alt="Nota: 9 sobre 10" width="240"/></p>]]></description>
     </item>
   </channel>
 </rss>

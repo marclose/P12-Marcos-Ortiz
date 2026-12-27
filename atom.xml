@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <id>https://marclose.github.io/P12-Marcos-Ortiz/</id>
+  <title>Reseñas de videojuegos de Marcos</title>
+  <subtitle>Mi opinión sobre los juegos que voy jugando.</subtitle>
+  <updated>2026-12-27T12:00:00+01:00</updated>
+  <author><name>Marcos</name></author>
+  <link href="https://marclose.github.io/P12-Marcos-Ortiz/" rel="alternate" type="text/html"/>
+  <link href="https://marclose.github.io/P12-Marcos-Ortiz/atom.xml" rel="self" type="application/atom+xml"/>
+  <entry>
+    <id>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-27-celeste.html</id>
+    <title>Reseña: Celeste</title>
+    <updated>2026-12-27T12:00:00+01:00</updated>
+    <published>2026-12-27T12:00:00+01:00</published>
+    <link href="https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-27-celeste.html"/>
+    <summary>Los controles responden muy bien y cada pantalla es un reto corto. Fallas mucho, pero vuelves a intentarlo enseguida.</summary>
+    <content type="html"><![CDATA[<p>Los controles responden muy bien y cada pantalla es un reto corto. Fallas mucho, pero vuelves a intentarlo enseguida.</p><p><img src="https://marclose.github.io/P12-Marcos-Ortiz/img/celeste.svg" alt="Nota: 9 sobre 10" width="240"/></p>]]></content>
+  </entry>
+  <entry>
+    <id>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-27-silksong.html</id>
+    <title>Reseña: Hollow Knight: Silksong</title>
+    <updated>2026-12-27T10:00:00+01:00</updated>
+    <published>2026-12-27T10:00:00+01:00</published>
+    <link href="https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-27-silksong.html"/>
+    <summary>Silksong me ha gustado mucho: combates rápidos y muchas ganas de explorar.</summary>
+    <content type="html"><![CDATA[<p>Silksong me ha gustado mucho: combates rápidos y muchas ganas de explorar.</p><p><img src="https://marclose.github.io/P12-Marcos-Ortiz/img/silksong.svg" alt="Nota: 9 sobre 10" width="240"/></p>]]></content>
+  </entry>
+  <entry>
+    <id>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-18-gta-vi.html</id>
+    <title>Reseña: Grand Theft Auto VI</title>
+    <updated>2026-12-18T17:30:00+01:00</updated>
+    <published>2026-12-18T17:30:00+01:00</published>
+    <link href="https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-18-gta-vi.html"/>
+    <summary>Mi reseña de Grand Theft Auto VI, el juego de mundo abierto de Rockstar.</summary>
+    <content type="html"><![CDATA[<p>Mi reseña de Grand Theft Auto VI, el juego de mundo abierto de Rockstar.</p><p><img src="https://marclose.github.io/P12-Marcos-Ortiz/img/gta-vi.svg" alt="Nota: 9 sobre 10" width="240"/></p>]]></content>
+  </entry>
+</feed>
