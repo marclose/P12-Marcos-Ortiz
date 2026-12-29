@@ -3,10 +3,19 @@
   <id>https://marclose.github.io/P12-Marcos-Ortiz/</id>
   <title>Reseñas de videojuegos de Marcos</title>
   <subtitle>Mi opinión sobre los juegos que voy jugando.</subtitle>
-  <updated>2026-12-27T12:00:00+01:00</updated>
+  <updated>2026-12-29T12:00:00+01:00</updated>
   <author><name>Marcos</name></author>
   <link href="https://marclose.github.io/P12-Marcos-Ortiz/" rel="alternate" type="text/html"/>
   <link href="https://marclose.github.io/P12-Marcos-Ortiz/atom.xml" rel="self" type="application/atom+xml"/>
+  <entry>
+    <id>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-29-stardew-valley.html</id>
+    <title>Reseña: Stardew Valley</title>
+    <updated>2026-12-29T12:00:00+01:00</updated>
+    <published>2026-12-29T12:00:00+01:00</published>
+    <link href="https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-29-stardew-valley.html"/>
+    <summary>Es muy relajante cuidar la granja y conocer a los vecinos. Siempre apetece jugar un día más.</summary>
+    <content type="html"><![CDATA[<p>Es muy relajante cuidar la granja y conocer a los vecinos. Siempre apetece jugar un día más.</p><p><img src="https://marclose.github.io/P12-Marcos-Ortiz/img/stardew-valley.svg" alt="Nota: 8 sobre 10" width="240"/></p>]]></content>
+  </entry>
   <entry>
     <id>https://marclose.github.io/P12-Marcos-Ortiz/entradas/2026-12-27-celeste.html</id>
     <title>Reseña: Celeste</title>
